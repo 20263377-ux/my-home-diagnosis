@@ -6,10 +6,11 @@
     <link rel="stylesheet" href="style.css">
 </head>
 
-<body>
+<body id="top">
 
     <header>
         <h1>진단 결과</h1>
+        <p>유형별 예상 원인과 안전한 조치 방향 안내</p>
 
         <nav aria-label="주요 메뉴">
             <a href="index.html">메인</a>
@@ -29,19 +30,19 @@
         </p>
 
         <nav aria-label="결과 유형 선택">
-            <h3>결과 유형 선택</h3>
+            <h3>결과 유형 바로가기</h3>
             <ul>
-                <li><a href="#leak-result">누수 문제</a></li>
+                <li><a href="#leak-result">누수 및 수압 문제</a></li>
                 <li><a href="#electric-result">전기 문제</a></li>
-                <li><a href="#heating-result">난방 문제</a></li>
+                <li><a href="#heating-result">보일러 및 난방 문제</a></li>
                 <li><a href="#appliance-result">가전제품 문제</a></li>
                 <li><a href="#door-result">문 및 창문 문제</a></li>
                 <li><a href="#etc-result">기타 문제</a></li>
             </ul>
         </nav>
 
-        <article aria-labelledby="leak-result">
-            <h2 id="leak-result">누수 및 수압 문제</h2>
+        <article id="leak-result" aria-labelledby="leak-heading">
+            <h2 id="leak-heading">누수 및 수압 문제</h2>
 
             <section>
                 <h3>예상 원인</h3>
@@ -55,7 +56,7 @@
                 <h3>위험도 및 난이도</h3>
                 <dl>
                     <dt>위험도</dt>
-                    <dd>상황에 따라 다름</dd>
+                    <dd>보통~높음 (누수 확산 및 아래층 피해 주의)</dd>
                     <dt>작업 난이도</dt>
                     <dd>발생 위치와 누수 정도에 따라 다름</dd>
                 </dl>
@@ -78,8 +79,8 @@
 
         <hr>
 
-        <article aria-labelledby="electric-result">
-            <h2 id="electric-result">전기 문제</h2>
+        <article id="electric-result" aria-labelledby="electric-heading">
+            <h2 id="electric-heading">전기 문제</h2>
 
             <section>
                 <h3>예상 원인</h3>
@@ -93,7 +94,7 @@
                 <h3>위험도 및 난이도</h3>
                 <dl>
                     <dt>위험도</dt>
-                    <dd>감전 및 화재 위험이 있을 수 있음</dd>
+                    <dd>높음 (감전 및 화재 위험 주의)</dd>
                     <dt>작업 난이도</dt>
                     <dd>전문가 점검 권장</dd>
                 </dl>
@@ -116,8 +117,8 @@
 
         <hr>
 
-        <article aria-labelledby="heating-result">
-            <h2 id="heating-result">보일러 및 난방 문제</h2>
+        <article id="heating-result" aria-labelledby="heating-heading">
+            <h2 id="heating-heading">보일러 및 난방 문제</h2>
 
             <section>
                 <h3>예상 원인</h3>
@@ -131,7 +132,7 @@
                 <h3>위험도 및 난이도</h3>
                 <dl>
                     <dt>위험도</dt>
-                    <dd>가스 및 보일러 상태에 따라 다름</dd>
+                    <dd>보통~높음 (가스 누출 및 일산화탄소 주의)</dd>
                     <dt>작업 난이도</dt>
                     <dd>전문 점검이 필요할 수 있음</dd>
                 </dl>
@@ -147,15 +148,15 @@
                 <ul>
                     <li>보일러의 표시창과 오류 코드를 확인합니다.</li>
                     <li>제품 설명서의 기본 점검 사항을 확인합니다.</li>
-                    <li>가스 냄새나 이상 연소가 의심되면 즉시 안전한 곳으로 대피하고 관련 기관에 신고합니다.</li>
+                    <li>가스 냄새나 이상 연소가 의심되면 즉시 대피 후 신고합니다.</li>
                 </ul>
             </section>
         </article>
 
         <hr>
 
-        <article aria-labelledby="appliance-result">
-            <h2 id="appliance-result">가전제품 문제</h2>
+        <article id="appliance-result" aria-labelledby="appliance-heading">
+            <h2 id="appliance-heading">가전제품 문제</h2>
 
             <section>
                 <h3>예상 원인</h3>
@@ -169,7 +170,7 @@
                 <h3>위험도 및 난이도</h3>
                 <dl>
                     <dt>위험도</dt>
-                    <dd>제품 상태에 따라 다름</dd>
+                    <dd>낮음~보통 (제품 상태에 따라 다름)</dd>
                     <dt>작업 난이도</dt>
                     <dd>제품 종류와 고장 부위에 따라 다름</dd>
                 </dl>
@@ -184,16 +185,16 @@
                 <h3>해결 방향</h3>
                 <ul>
                     <li>제품 전원 및 외부 상태를 확인합니다.</li>
-                    <li>제품 설명서의 점검 방법을 확인합니다.</li>
-                    <li>내부 부품의 이상이 의심되면 전문 수리를 요청합니다.</li>
+                    <li>제품 설명서의 기본 점검 방법을 확인합니다.</li>
+                    <li>내부 부품 이상이 의심되면 공식 서비스센터에 문의합니다.</li>
                 </ul>
             </section>
         </article>
 
         <hr>
 
-        <article aria-labelledby="door-result">
-            <h2 id="door-result">문 및 창문 문제</h2>
+        <article id="door-result" aria-labelledby="door-heading">
+            <h2 id="door-heading">문 및 창문 문제</h2>
 
             <section>
                 <h3>예상 원인</h3>
@@ -207,7 +208,7 @@
                 <h3>위험도 및 난이도</h3>
                 <dl>
                     <dt>위험도</dt>
-                    <dd>손상 정도에 따라 다름</dd>
+                    <dd>낮음~보통 (유리 파손 및 추락 위험 주의)</dd>
                     <dt>작업 난이도</dt>
                     <dd>문제 위치와 손상 범위에 따라 다름</dd>
                 </dl>
@@ -222,7 +223,7 @@
                 <h3>해결 방향</h3>
                 <ul>
                     <li>문과 창문의 외부 손상 상태를 확인합니다.</li>
-                    <li>잠금장치와 경첩 상태를 확인합니다.</li>
+                    <li>잠금장치와 경첩의 고정 상태를 확인합니다.</li>
                     <li>유리 파손이나 구조적 손상이 있으면 전문가에게 문의합니다.</li>
                 </ul>
             </section>
@@ -230,8 +231,8 @@
 
         <hr>
 
-        <article aria-labelledby="etc-result">
-            <h2 id="etc-result">기타 문제</h2>
+        <article id="etc-result" aria-labelledby="etc-heading">
+            <h2 id="etc-heading">기타 문제</h2>
 
             <section>
                 <h3>예상 원인</h3>
@@ -268,12 +269,15 @@
 
         <section>
             <h2>추가 안전 안내</h2>
+            <p>직접 조치를 시도하기 전에 반드시 안전 수칙을 먼저 확인해 주세요.</p>
             <a href="guide.html">안전 수칙 및 추가 안내 확인하기</a>
+            <a href="#top">맨 위로 이동</a>
         </section>
 
     </main>
 
     <footer>
+        <p>내 집이 왜 그럴까?</p>
         <a href="diagnosis.html">다른 문제 진단하기</a>
         <a href="index.html">메인으로 돌아가기</a>
     </footer>
